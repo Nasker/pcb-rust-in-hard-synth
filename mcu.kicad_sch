@@ -2272,7 +2272,7 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 123.19) (xy 167.64 123.19)
+			(xy 160.02 123.19) (xy 175.26 123.19)
 		)
 		(stroke
 			(width 0)
@@ -2337,6 +2337,28 @@
 		(uuid "1deda734-f4cd-4ad0-918c-06532c520597")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 175.26 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "BTN_2"
+		(shape input)
+		(at 175.26 153.67 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1fac81d7-fc0c-49ea-a64e-c30d81febb5f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 175.26 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2481,6 +2503,28 @@
 			)
 		)
 	)
+	(global_label "BTN_4"
+		(shape input)
+		(at 175.26 135.89 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7ae6aecc-86c0-49d0-b2d6-0c361f2e27e6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 175.26 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
 	(global_label "OLED_SDA"
 		(shape input)
 		(at 91.44 118.11 180)
@@ -2525,50 +2569,6 @@
 			)
 		)
 	)
-	(global_label "BTN_1"
-		(shape input)
-		(at 175.26 135.89 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "951b2d59-7f80-4a85-9e76-f97e7654a11e")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 175.26 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "POT_4"
-		(shape input)
-		(at 175.26 133.35 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "952ce969-40b1-4751-8bb9-17616877da42")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 175.26 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
 	(global_label "SD_SCK"
 		(shape input)
 		(at 250.19 143.51 180)
@@ -2591,7 +2591,7 @@
 			)
 		)
 	)
-	(global_label "BTN_4"
+	(global_label "BTN_1"
 		(shape input)
 		(at 91.44 107.95 180)
 		(effects
@@ -2600,7 +2600,7 @@
 			)
 			(justify right)
 		)
-		(uuid "9eeb60bb-9089-47ae-b3af-3d8ed92c7156")
+		(uuid "9b11533e-0e55-4edb-a5c4-371792bee195")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 91.44 107.95 0)
 			(hide yes)
@@ -2635,28 +2635,6 @@
 			)
 		)
 	)
-	(global_label "BTN_2"
-		(shape input)
-		(at 175.26 156.21 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "a1b892c1-643f-4012-a9fe-9e5da946ed8e")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 175.26 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
 	(global_label "POT_2"
 		(shape input)
 		(at 175.26 128.27 0)
@@ -2679,6 +2657,28 @@
 			)
 		)
 	)
+	(global_label "BTN_3"
+		(shape input)
+		(at 175.26 156.21 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b08634e4-7838-4f51-8e26-a6e6141338dc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 175.26 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
 	(global_label "SD_MISO"
 		(shape input)
 		(at 175.26 148.59 0)
@@ -2691,28 +2691,6 @@
 		(uuid "b680a0d5-d6a8-46de-9ca4-d1fb51344948")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 175.26 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "BTN_3"
-		(shape input)
-		(at 175.26 153.67 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "b91a92c1-8655-464b-b6b8-1fd7bed86b8b")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 175.26 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2911,6 +2889,28 @@
 		(uuid "eb3712cc-5d5e-4f83-9282-c4bcc82bc998")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 91.44 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "POT_4"
+		(shape input)
+		(at 175.26 133.35 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ed495185-9606-4973-98de-d5539377727f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 175.26 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

@@ -549,7 +549,7 @@
       "plot": "",
       "pos_files": "",
       "specctra_dsn": "",
-      "step": "../../../Desktop/RustInSynthPCB.step",
+      "step": "Enclosure/RustInSynthPCB.step",
       "svg": "",
       "vrml": ""
     },

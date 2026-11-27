@@ -2708,7 +2708,7 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 133.35) (xy 153.67 133.35)
+			(xy 121.92 133.35) (xy 119.38 133.35)
 		)
 		(stroke
 			(width 0)
@@ -2768,7 +2768,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 133.35) (xy 92.71 133.35)
+			(xy 153.67 133.35) (xy 151.13 133.35)
 		)
 		(stroke
 			(width 0)
@@ -2788,7 +2788,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 133.35) (xy 123.19 133.35)
+			(xy 91.44 133.35) (xy 88.9 133.35)
 		)
 		(stroke
 			(width 0)
@@ -2890,7 +2890,7 @@
 	)
 	(global_label "BTN_3"
 		(shape input)
-		(at 92.71 133.35 180)
+		(at 151.13 133.35 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2899,7 +2899,7 @@
 		)
 		(uuid "2b08033e-21dc-4fe3-9291-cac0b29ad7c5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 92.71 133.35 0)
+			(at 151.13 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2934,7 +2934,7 @@
 	)
 	(global_label "BTN_2"
 		(shape input)
-		(at 153.67 133.35 180)
+		(at 119.38 133.35 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2943,7 +2943,7 @@
 		)
 		(uuid "3c651645-70e8-4bbe-8cfc-6c813d23f46c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 153.67 133.35 0)
+			(at 119.38 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2956,7 +2956,7 @@
 	)
 	(global_label "BTN_1"
 		(shape input)
-		(at 123.19 133.35 180)
+		(at 88.9 133.35 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2965,7 +2965,7 @@
 		)
 		(uuid "40315e31-fdbc-4bd6-8e65-02854561dd68")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 123.19 133.35 0)
+			(at 88.9 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3540,7 +3540,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 166.37 133.35 0)
+		(at 132.08 133.35 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3550,7 +3550,7 @@
 		(dnp no)
 		(uuid "0fe4d62c-1a68-4689-b44d-c7e9944ad1ce")
 		(property "Reference" "#PWR08"
-			(at 166.37 127 0)
+			(at 132.08 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3561,7 +3561,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 168.148 138.43 0)
+			(at 133.858 138.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3571,7 +3571,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 166.37 133.35 0)
+			(at 132.08 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3582,7 +3582,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 166.37 133.35 0)
+			(at 132.08 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3593,7 +3593,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 166.37 133.35 0)
+			(at 132.08 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4001,7 +4001,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 130.81 133.35 0)
+		(at 96.52 133.35 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4011,7 +4011,7 @@
 		(dnp no)
 		(uuid "6257147f-4b02-4d67-a5db-a346a7060c51")
 		(property "Reference" "SW1"
-			(at 129.286 125.73 0)
+			(at 94.996 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4022,7 +4022,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 131.064 128.27 0)
+			(at 96.774 128.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4031,8 +4031,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:Panasonic_EVQPUM_EVQPUD"
-			(at 130.81 138.43 0)
+		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm_H4.3mm"
+			(at 96.52 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4043,7 +4043,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 130.81 138.43 0)
+			(at 96.52 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4054,7 +4054,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 130.81 133.35 0)
+			(at 96.52 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4111,7 +4111,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Local_Libraries:RotaryEncoder_EC12E-SMD"
+		(property "Footprint" "Rotary_Encoder:RotaryEncoder_Bourns_Vertical_PEC12R-3x17F-Sxxxx"
 			(at 95.25 94.996 0)
 			(hide yes)
 			(show_name no)
@@ -4200,7 +4200,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:Panasonic_EVQPUM_EVQPUD"
+		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm_H4.3mm"
 			(at 186.69 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -4250,7 +4250,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 161.29 133.35 0)
+		(at 127 133.35 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4260,7 +4260,7 @@
 		(dnp no)
 		(uuid "71bf42fb-6778-4bd1-82bf-674c11ce7f87")
 		(property "Reference" "SW2"
-			(at 159.258 125.984 0)
+			(at 124.968 125.984 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4271,7 +4271,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 161.544 128.016 0)
+			(at 127.254 128.016 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4280,8 +4280,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:Panasonic_EVQPUM_EVQPUD"
-			(at 161.29 138.43 0)
+		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm_H4.3mm"
+			(at 127 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4292,7 +4292,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 161.29 138.43 0)
+			(at 127 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4303,7 +4303,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 161.29 133.35 0)
+			(at 127 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4436,7 +4436,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Potentiometer_SMD:Potentiometer_ACP_CA9-VSMD_Vertical"
+		(property "Footprint" "Potentiometer_THT:Potentiometer_Bourns_PTV09A-1_Single_Vertical"
 			(at 125.73 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -4565,7 +4565,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 135.89 133.35 0)
+		(at 101.6 133.35 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4575,7 +4575,7 @@
 		(dnp no)
 		(uuid "87871383-a362-4add-9e11-433e04d0ada2")
 		(property "Reference" "#PWR07"
-			(at 135.89 127 0)
+			(at 101.6 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4586,7 +4586,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 136.144 137.16 0)
+			(at 101.854 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4596,7 +4596,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 135.89 133.35 0)
+			(at 101.6 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4607,7 +4607,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 135.89 133.35 0)
+			(at 101.6 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4618,7 +4618,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 135.89 133.35 0)
+			(at 101.6 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4719,7 +4719,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 100.33 133.35 0)
+		(at 158.75 133.35 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4730,7 +4730,7 @@
 		(fields_autoplaced yes)
 		(uuid "b1f362ad-1313-42da-892e-243efdde257a")
 		(property "Reference" "SW4"
-			(at 100.33 125.73 0)
+			(at 158.75 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4740,7 +4740,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 100.33 128.27 0)
+			(at 158.75 128.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4749,8 +4749,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:Panasonic_EVQPUM_EVQPUD"
-			(at 100.33 128.27 0)
+		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm_H4.3mm"
+			(at 158.75 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4761,7 +4761,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 100.33 128.27 0)
+			(at 158.75 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4772,7 +4772,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 100.33 133.35 0)
+			(at 158.75 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4799,7 +4799,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 105.41 133.35 0)
+		(at 163.83 133.35 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4809,7 +4809,7 @@
 		(dnp no)
 		(uuid "bc632813-d3af-4fe4-85da-e4c3846d4b5a")
 		(property "Reference" "#PWR043"
-			(at 105.41 139.7 0)
+			(at 163.83 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4820,7 +4820,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 105.3492 137.1783 0)
+			(at 163.7692 137.1783 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4830,7 +4830,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 105.41 133.35 0)
+			(at 163.83 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4841,7 +4841,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 105.41 133.35 0)
+			(at 163.83 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4852,7 +4852,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 105.41 133.35 0)
+			(at 163.83 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5134,7 +5134,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Potentiometer_SMD:Potentiometer_ACP_CA9-VSMD_Vertical"
+		(property "Footprint" "Potentiometer_THT:Potentiometer_Bourns_PTV09A-1_Single_Vertical"
 			(at 186.69 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -5296,7 +5296,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Potentiometer_SMD:Potentiometer_ACP_CA9-VSMD_Vertical"
+		(property "Footprint" "Potentiometer_THT:Potentiometer_Bourns_PTV09A-1_Single_Vertical"
 			(at 95.25 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -5411,7 +5411,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Potentiometer_SMD:Potentiometer_ACP_CA9-VSMD_Vertical"
+		(property "Footprint" "Potentiometer_THT:Potentiometer_Bourns_PTV09A-1_Single_Vertical"
 			(at 156.21 68.58 0)
 			(hide yes)
 			(show_name no)
