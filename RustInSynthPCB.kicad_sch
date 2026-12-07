@@ -121,7 +121,7 @@
 		)
 		(uuid "520a41cd-cc0e-4519-98f7-dd15ca01a195")
 		(property "Sheetname" "MIDI"
-			(at 260.35 115.062 0)
+			(at 260.35 112.776 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -168,7 +168,7 @@
 		)
 		(uuid "d88afb29-f619-41d9-b2c7-39b5a79080d1")
 		(property "Sheetname" "MCU"
-			(at 160.528 113.792 0)
+			(at 163.068 112.522 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
